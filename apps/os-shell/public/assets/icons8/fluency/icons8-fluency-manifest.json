@@ -1,0 +1,140 @@
+{
+  "provider": "Icons8",
+  "style": "Fluency Color",
+  "source": "https://icons8.com/l/fluency-system/",
+  "note": "Bundled locally so WinNow does not request icon CDN assets at runtime.",
+  "icons": [
+    {
+      "name": "app-store",
+      "label": "App Store",
+      "slug": "shopping-bag",
+      "sourceUrl": "https://icons8.com/icon/set/shopping-bag/fluency"
+    },
+    {
+      "name": "archive",
+      "label": "Archive",
+      "slug": "archive",
+      "sourceUrl": "https://icons8.com/icon/set/archive/fluency"
+    },
+    {
+      "name": "calculator",
+      "label": "Calculator",
+      "slug": "calculator",
+      "sourceUrl": "https://icons8.com/icon/set/calculator/fluency"
+    },
+    {
+      "name": "collection",
+      "label": "Collection",
+      "slug": "opened-folder",
+      "sourceUrl": "https://icons8.com/icon/set/opened-folder/fluency"
+    },
+    {
+      "name": "dashboard",
+      "label": "Dashboard",
+      "slug": "analytics",
+      "sourceUrl": "https://icons8.com/icon/set/analytics/fluency"
+    },
+    {
+      "name": "dataset",
+      "label": "Dataset",
+      "slug": "database",
+      "sourceUrl": "https://icons8.com/icon/set/database/fluency"
+    },
+    {
+      "name": "document",
+      "label": "Document",
+      "slug": "document",
+      "sourceUrl": "https://icons8.com/icon/set/document/fluency"
+    },
+    {
+      "name": "evidence",
+      "label": "Evidence",
+      "slug": "microscope",
+      "sourceUrl": "https://icons8.com/icon/set/microscope/fluency"
+    },
+    {
+      "name": "files",
+      "label": "File Explorer",
+      "slug": "opened-folder",
+      "sourceUrl": "https://icons8.com/icon/set/opened-folder/fluency"
+    },
+    {
+      "name": "insight",
+      "label": "Insight",
+      "slug": "light-on",
+      "sourceUrl": "https://icons8.com/icon/set/light-on/fluency"
+    },
+    {
+      "name": "knowledge-base",
+      "label": "Knowledge Base",
+      "slug": "books",
+      "sourceUrl": "https://icons8.com/icon/set/books/fluency"
+    },
+    {
+      "name": "notebook",
+      "label": "Notebook",
+      "slug": "journal",
+      "sourceUrl": "https://icons8.com/icon/set/journal/fluency"
+    },
+    {
+      "name": "notepad",
+      "label": "Notepad",
+      "slug": "notepad",
+      "sourceUrl": "https://icons8.com/icon/set/notepad/fluency"
+    },
+    {
+      "name": "pipeline",
+      "label": "Pipeline",
+      "slug": "hub",
+      "sourceUrl": "https://icons8.com/icon/set/hub/fluency"
+    },
+    {
+      "name": "project",
+      "label": "Project",
+      "slug": "briefcase",
+      "sourceUrl": "https://icons8.com/icon/set/briefcase/fluency"
+    },
+    {
+      "name": "report",
+      "label": "Report",
+      "slug": "report-card",
+      "sourceUrl": "https://icons8.com/icon/set/report-card/fluency"
+    },
+    {
+      "name": "settings",
+      "label": "Settings",
+      "slug": "settings",
+      "sourceUrl": "https://icons8.com/icon/set/settings/fluency"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "slug": "database",
+      "sourceUrl": "https://icons8.com/icon/set/database/fluency"
+    },
+    {
+      "name": "tasks",
+      "label": "Task Manager",
+      "slug": "task-planning",
+      "sourceUrl": "https://icons8.com/icon/set/task-planning/fluency"
+    },
+    {
+      "name": "workflow",
+      "label": "Workflow",
+      "slug": "flow-chart",
+      "sourceUrl": "https://icons8.com/icon/set/flow-chart/fluency"
+    },
+    {
+      "name": "workspace",
+      "label": "Workspace",
+      "slug": "window",
+      "sourceUrl": "https://icons8.com/icon/set/window/fluency"
+    },
+    {
+      "name": "agent",
+      "label": "Agent",
+      "slug": "robot",
+      "sourceUrl": "https://icons8.com/icon/set/robot/fluency"
+    }
+  ]
+}

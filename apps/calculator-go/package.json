@@ -1,0 +1,19 @@
+{
+  "name": "@winnow/calculator-go",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs && vite preview --host 127.0.0.1 --port 5276 --strictPort",
+    "test:go": "go test ./internal/...",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@winnow/app-sdk-wasm": "workspace:*",
+    "@winnow/os-api": "workspace:*",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  },
+  "devDependencies": {}
+}

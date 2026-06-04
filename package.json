@@ -1,0 +1,45 @@
+{
+  "name": "winnow-os",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WinNow OS, a browser-based desktop shell with independent iframe and WASM apps.",
+  "author": "Thomas Klok Rohde <rohde.thomas@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThomasRohde/winnow-os.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThomasRohde/winnow-os/issues"
+  },
+  "homepage": "https://github.com/ThomasRohde/winnow-os#readme",
+  "packageManager": "pnpm@10.21.0",
+  "scripts": {
+    "dev": "pnpm --filter @winnow/os-shell dev --host 127.0.0.1 --port 5173",
+    "build": "pnpm -r --if-present build",
+    "build:here-now": "node tools/compose-here-now.mjs",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "vitest run && pnpm --filter @winnow/calculator-go test:go",
+    "test:e2e": "node tools/e2e-shell.mjs",
+    "lint": "node tools/lint-source.mjs",
+    "smoke:calculator": "node tools/calculator-static-smoke.mjs",
+    "publish:calculator": "node tools/publish-calculator.mjs",
+    "smoke:static": "node tools/static-smoke.mjs",
+    "build:public-demo": "node tools/compose-here-now.mjs --public-demo",
+    "smoke:public-demo": "node tools/public-demo-smoke.mjs",
+    "smoke:live-private": "node tools/live-private-smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.12",
+    "playwright": "1.58.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "vitest": "3.2.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss": "8.5.6"
+    }
+  }
+}

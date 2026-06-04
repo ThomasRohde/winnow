@@ -1,0 +1,26 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+.vite/
+test-results/
+playwright-report/
+.dev-logs/
+.deploy/
+tmp/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.herenow/*
+!.herenow/
+!.herenow/data.json
+!.herenow/proxy.json
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+
+

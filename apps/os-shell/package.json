@@ -1,0 +1,27 @@
+{
+  "name": "@winnow/os-shell",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@fluentui/react-icons": "2.0.309",
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "@winnow/app-manifest": "workspace:*",
+    "@winnow/os-api": "workspace:*",
+    "@winnow/security": "workspace:*",
+    "@winnow/shell-ui": "workspace:*",
+    "@winnow/storage": "workspace:*",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  }
+}

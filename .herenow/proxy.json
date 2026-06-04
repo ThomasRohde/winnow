@@ -1,0 +1,15 @@
+{
+  "proxies": {
+    "/api/hn/*": {
+      "upstream": "https://here.now/api/v1",
+      "headers": {
+        "Authorization": "Bearer ${WINNOW_DRIVE_TOKEN}"
+      },
+      "rateLimit": "100/hour/ip"
+    },
+    "/api/hn-upload/*": {
+      "upstream": "https://263414d00e3a6cea35ccd465d3093cb3.r2.cloudflarestorage.com",
+      "rateLimit": "100/hour/ip"
+    }
+  }
+}

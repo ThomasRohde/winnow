@@ -1,0 +1,10 @@
+export const PROTOCOL = "winnow.os.rpc" as const;
+export const PROTOCOL_VERSION = 1 as const;
+export const API_VERSION = "1.0.0" as const;
+export const OS_VERSION = "0.1.0-local" as const;
+export const MAX_RPC_BYTES = 1_048_576;
+export const MAX_FILE_BYTES = 16_777_216;
+export const HANDSHAKE_TIMEOUT_MS = 5_000;
+export const RPC_TIMEOUT_MS = 15_000;
+export const PING_INTERVAL_MS = 10_000;
+export const MAX_INFLIGHT_REQUESTS = 32;

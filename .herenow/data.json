@@ -1,0 +1,64 @@
+{
+  "collections": {
+    "registry": {
+      "fields": {
+        "record_key": { "type": "string", "required": true, "maxLength": 512, "trim": true },
+        "value_json": { "type": "string", "required": true, "maxLength": 8192 },
+        "version": { "type": "integer", "required": true, "minimum": 1 }
+      },
+      "access": {
+        "read": "public",
+        "insert": "public",
+        "update": "public",
+        "delete": "public"
+      },
+      "publicMutation": "open",
+      "rateLimit": "120/hour/ip"
+    },
+    "settings": {
+      "fields": {
+        "record_key": { "type": "string", "required": true, "maxLength": 512, "trim": true },
+        "value_json": { "type": "string", "required": true, "maxLength": 8192 },
+        "version": { "type": "integer", "required": true, "minimum": 1 }
+      },
+      "access": {
+        "read": "public",
+        "insert": "public",
+        "update": "public",
+        "delete": "public"
+      },
+      "publicMutation": "open",
+      "rateLimit": "120/hour/ip"
+    },
+    "sessions": {
+      "fields": {
+        "record_key": { "type": "string", "required": true, "maxLength": 512, "trim": true },
+        "value_json": { "type": "string", "required": true, "maxLength": 8192 },
+        "version": { "type": "integer", "required": true, "minimum": 1 }
+      },
+      "access": {
+        "read": "public",
+        "insert": "public",
+        "update": "public",
+        "delete": "public"
+      },
+      "publicMutation": "open",
+      "rateLimit": "120/hour/ip"
+    },
+    "kv": {
+      "fields": {
+        "record_key": { "type": "string", "required": true, "maxLength": 512, "trim": true },
+        "value_json": { "type": "string", "required": true, "maxLength": 8192 },
+        "version": { "type": "integer", "required": true, "minimum": 1 }
+      },
+      "access": {
+        "read": "public",
+        "insert": "public",
+        "update": "public",
+        "delete": "public"
+      },
+      "publicMutation": "open",
+      "rateLimit": "120/hour/ip"
+    }
+  }
+}

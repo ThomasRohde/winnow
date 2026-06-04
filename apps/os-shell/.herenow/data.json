@@ -1,0 +1,32 @@
+{
+  "collections": {
+    "registry": {
+      "fields": {
+        "value": "string",
+        "updatedAt": "string",
+        "version": "number"
+      }
+    },
+    "settings": {
+      "fields": {
+        "value": "string",
+        "updatedAt": "string",
+        "version": "number"
+      }
+    },
+    "sessions": {
+      "fields": {
+        "value": "string",
+        "updatedAt": "string",
+        "version": "number"
+      }
+    },
+    "kv": {
+      "fields": {
+        "value": "string",
+        "updatedAt": "string",
+        "version": "number"
+      }
+    }
+  }
+}
